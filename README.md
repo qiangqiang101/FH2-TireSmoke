@@ -8,6 +8,10 @@ Colored tire smoke for Forza Horizon 2 on PC (Azimuth), set for each car you own
 
 Only tire smoke changes. Dust, dirt and grass keep their own look.
 
+![Kit](screenshots/kit.png)
+![Paint](screenshots/paint.png)
+![Color](screenshots/color.png)
+
 ## Install
 
 Download `TireSmoke-<version>.zip` from [Releases](https://github.com/qiangqiang101/FH2-TireSmoke/releases) and extract it into the Azimuth folder, next to `azimuth.exe`. It has the mod (`fh2-mods\TireSmoke.dll`) and the FH2 Mod Platform 2.10.0 it needs (`DWrite.dll`). If you already have a newer platform, keep your own `DWrite.dll`.
