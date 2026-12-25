@@ -1,0 +1,153 @@
+# TireSmoke in zh_Hant: how to change it is in docs/translating.md of the FH2 Mod Platform.
+msgid ""
+msgstr ""
+"Project-Id-Version: TireSmoke\n"
+"Language: zh_Hant\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. the garage upgrade's name, under Custom upgrade > Tires and Rims
+#: src/kit.h:563
+#, max-length:40
+msgctxt "garage.kit.name"
+msgid "Tire Smoke Kit"
+msgstr "輪胎煙霧套件"
+
+#. the upgrade's description in the garage
+#: src/kit.h:565
+#, max-length:110
+msgctxt "garage.kit.description"
+msgid "Colored tire smoke. With the kit on, pick the color in Paint Car > Tire Smoke Color."
+msgstr "彩色輪胎煙霧。裝上套件後，可在「塗裝車輛」>「輪胎煙霧顏色」選擇顏色。"
+
+#. the first choice, normal smoke (use the game's own word for a stock part)
+#: src/kit.h:567
+#, max-length:40
+msgctxt "garage.stock.name"
+msgid "Stock"
+msgstr "原廠"
+
+#. the part you buy
+#: src/kit.h:569
+#, max-length:40
+msgctxt "garage.colored.name"
+msgid "Colored Tire Smoke"
+msgstr "彩色輪胎煙霧"
+
+#. the description of the Stock choice
+#: src/kit.h:571
+#, max-length:110
+msgctxt "garage.stock.description"
+msgid "Normal tire smoke."
+msgstr "一般的輪胎煙霧。"
+
+#. the description of the part you buy
+#: src/kit.h:573
+#, max-length:110
+msgctxt "garage.colored.description"
+msgid "Colors this car's tire smoke. Pick the color in Paint Car > Tire Smoke Color."
+msgstr "為這輛車的輪胎煙霧加上顏色。可在「塗裝車輛」>「輪胎煙霧顏色」選擇顏色。"
+
+#. the box after choosing Tire Smoke Color, in capitals
+#: src/kit.h:575
+#, max-length:28
+msgctxt "paint.wheels.title"
+msgid "TIRE SMOKE COLOR"
+msgstr "輪胎煙霧顏色"
+
+#. the question in that box
+#: src/kit.h:577
+#, max-length:60
+msgctxt "paint.wheels.message"
+msgid "Which wheels do you want to change?"
+msgstr "您想要變更哪些車輪？"
+
+#. a choice in that box
+#: src/kit.h:579
+#, max-length:22
+msgctxt "paint.wheels.all"
+msgid "All Wheels"
+msgstr "所有車輪"
+
+#. a choice in that box
+#: src/kit.h:581
+#, max-length:22
+msgctxt "paint.wheels.front"
+msgid "Front Wheels"
+msgstr "前輪"
+
+#. a choice in that box
+#: src/kit.h:583
+#, max-length:22
+msgctxt "paint.wheels.front_left"
+msgid "Front Left"
+msgstr "左前輪"
+
+#. a choice in that box
+#: src/kit.h:585
+#, max-length:22
+msgctxt "paint.wheels.front_right"
+msgid "Front Right"
+msgstr "右前輪"
+
+#. a choice in that box
+#: src/kit.h:587
+#, max-length:22
+msgctxt "paint.wheels.rear"
+msgid "Rear Wheels"
+msgstr "後輪"
+
+#. a choice in that box
+#: src/kit.h:589
+#, max-length:22
+msgctxt "paint.wheels.rear_left"
+msgid "Rear Left"
+msgstr "左後輪"
+
+#. a choice in that box
+#: src/kit.h:591
+#, max-length:22
+msgctxt "paint.wheels.rear_right"
+msgid "Rear Right"
+msgstr "右後輪"
+
+#. the Paint Car tile for the tire smoke's color, in capitals like the game's own (PAINT RIMS)
+#: src/paint.h:118
+#, max-length:40
+msgctxt "paint.tile"
+msgid "TIRE SMOKE COLOR"
+msgstr "輪胎煙霧顏色"
+
+#. the switch for all coloured smoke
+#: src/tiresmoke.cpp:282
+#, max-length:30
+msgctxt "row.Enabled.label"
+msgid "Colored Tire Smoke"
+msgstr "彩色輪胎煙霧"
+
+#: src/tiresmoke.cpp:283
+#, max-length:450
+msgctxt "row.Enabled.description"
+msgid "Cars with the Tire Smoke Kit (Garage > Upgrades > Tires and Rims) have colored tire smoke. Pick the color in Paint Car > Tire Smoke Color, for all wheels or each one."
+msgstr "裝有輪胎煙霧套件 (「車庫」>「升級套件」>「輪胎與輪圈」) 的車輛會有彩色輪胎煙霧。可在「塗裝車輛」>「輪胎煙霧顏色」為所有車輪或個別車輪選擇顏色。"
+
+#. the chance of coloured smoke for each Drivatar, 0 to 100 %
+#: src/tiresmoke.cpp:291
+#, max-length:26
+msgctxt "row.DrivatarChance.label"
+msgid "Drivatars with Colored Smoke"
+msgstr "Drivatar 彩色煙霧"
+
+#: src/tiresmoke.cpp:292
+#, max-length:450
+msgctxt "row.DrivatarChance.description"
+msgid "How many Drivatars, in percent, have tire smoke of a random color. 0: none. Counts for Drivatars you meet from now on."
+msgstr "輪胎煙霧為隨機顏色的 Drivatar 百分比。0：沒有。適用於您之後遇到的 Drivatar。"
+
+#: src/tiresmoke.cpp:349
+#, max-length:450
+msgctxt "mod.description"
+msgid "Colored tire smoke: fit the Tire Smoke Kit in the garage and pick the color in Paint Car. Some Drivatars have it too."
+msgstr "彩色輪胎煙霧：在車庫裝上輪胎煙霧套件，再到「塗裝車輛」選擇顏色。部分 Drivatar 也會有。"

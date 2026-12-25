@@ -1,0 +1,153 @@
+# TireSmoke in fr: how to change it is in docs/translating.md of the FH2 Mod Platform.
+msgid ""
+msgstr ""
+"Project-Id-Version: TireSmoke\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. the garage upgrade's name, under Custom upgrade > Tires and Rims
+#: src/kit.h:563
+#, max-length:40
+msgctxt "garage.kit.name"
+msgid "Tire Smoke Kit"
+msgstr "Kit fumée de pneus"
+
+#. the upgrade's description in the garage
+#: src/kit.h:565
+#, max-length:110
+msgctxt "garage.kit.description"
+msgid "Colored tire smoke. With the kit on, pick the color in Paint Car > Tire Smoke Color."
+msgstr "Fumée de pneus colorée. Une fois le kit monté, choisissez la couleur dans Peindre voiture > Couleur de fumée."
+
+#. the first choice, normal smoke (use the game's own word for a stock part)
+#: src/kit.h:567
+#, max-length:40
+msgctxt "garage.stock.name"
+msgid "Stock"
+msgstr "D'origine"
+
+#. the part you buy
+#: src/kit.h:569
+#, max-length:40
+msgctxt "garage.colored.name"
+msgid "Colored Tire Smoke"
+msgstr "Fumée de pneus colorée"
+
+#. the description of the Stock choice
+#: src/kit.h:571
+#, max-length:110
+msgctxt "garage.stock.description"
+msgid "Normal tire smoke."
+msgstr "Fumée de pneus normale."
+
+#. the description of the part you buy
+#: src/kit.h:573
+#, max-length:110
+msgctxt "garage.colored.description"
+msgid "Colors this car's tire smoke. Pick the color in Paint Car > Tire Smoke Color."
+msgstr "Colore la fumée des pneus de cette voiture. Couleur au choix dans Peindre voiture > Couleur de fumée."
+
+#. the box after choosing Tire Smoke Color, in capitals
+#: src/kit.h:575
+#, max-length:28
+msgctxt "paint.wheels.title"
+msgid "TIRE SMOKE COLOR"
+msgstr "COULEUR DE FUMÉE"
+
+#. the question in that box
+#: src/kit.h:577
+#, max-length:60
+msgctxt "paint.wheels.message"
+msgid "Which wheels do you want to change?"
+msgstr "Quelles roues voulez-vous modifier ?"
+
+#. a choice in that box
+#: src/kit.h:579
+#, max-length:22
+msgctxt "paint.wheels.all"
+msgid "All Wheels"
+msgstr "Toutes les roues"
+
+#. a choice in that box
+#: src/kit.h:581
+#, max-length:22
+msgctxt "paint.wheels.front"
+msgid "Front Wheels"
+msgstr "Roues avant"
+
+#. a choice in that box
+#: src/kit.h:583
+#, max-length:22
+msgctxt "paint.wheels.front_left"
+msgid "Front Left"
+msgstr "Avant gauche"
+
+#. a choice in that box
+#: src/kit.h:585
+#, max-length:22
+msgctxt "paint.wheels.front_right"
+msgid "Front Right"
+msgstr "Avant droite"
+
+#. a choice in that box
+#: src/kit.h:587
+#, max-length:22
+msgctxt "paint.wheels.rear"
+msgid "Rear Wheels"
+msgstr "Roues arrière"
+
+#. a choice in that box
+#: src/kit.h:589
+#, max-length:22
+msgctxt "paint.wheels.rear_left"
+msgid "Rear Left"
+msgstr "Arrière gauche"
+
+#. a choice in that box
+#: src/kit.h:591
+#, max-length:22
+msgctxt "paint.wheels.rear_right"
+msgid "Rear Right"
+msgstr "Arrière droite"
+
+#. the Paint Car tile for the tire smoke's color, in capitals like the game's own (PAINT RIMS)
+#: src/paint.h:118
+#, max-length:40
+msgctxt "paint.tile"
+msgid "TIRE SMOKE COLOR"
+msgstr "COULEUR DE FUMÉE"
+
+#. the switch for all coloured smoke
+#: src/tiresmoke.cpp:282
+#, max-length:30
+msgctxt "row.Enabled.label"
+msgid "Colored Tire Smoke"
+msgstr "Fumée de pneus colorée"
+
+#: src/tiresmoke.cpp:283
+#, max-length:450
+msgctxt "row.Enabled.description"
+msgid "Cars with the Tire Smoke Kit (Garage > Upgrades > Tires and Rims) have colored tire smoke. Pick the color in Paint Car > Tire Smoke Color, for all wheels or each one."
+msgstr "Les voitures équipées du kit fumée de pneus (Garage > Améliorations > Pneus et jantes) ont une fumée de pneus colorée. Choisissez la couleur dans Peindre voiture > Couleur de fumée, pour toutes les roues ou pour chacune."
+
+#. the chance of coloured smoke for each Drivatar, 0 to 100 %
+#: src/tiresmoke.cpp:291
+#, max-length:26
+msgctxt "row.DrivatarChance.label"
+msgid "Drivatars with Colored Smoke"
+msgstr "Drivatars à fumée colorée"
+
+#: src/tiresmoke.cpp:292
+#, max-length:450
+msgctxt "row.DrivatarChance.description"
+msgid "How many Drivatars, in percent, have tire smoke of a random color. 0: none. Counts for Drivatars you meet from now on."
+msgstr "Pourcentage de Drivatars dont la fumée de pneus a une couleur aléatoire. 0 : aucun. S'applique aux Drivatars que vous croiserez à partir de maintenant."
+
+#: src/tiresmoke.cpp:349
+#, max-length:450
+msgctxt "mod.description"
+msgid "Colored tire smoke: fit the Tire Smoke Kit in the garage and pick the color in Paint Car. Some Drivatars have it too."
+msgstr "Fumée de pneus colorée : montez le kit fumée de pneus au garage et choisissez la couleur dans Peindre voiture. Certains Drivatars en ont aussi."

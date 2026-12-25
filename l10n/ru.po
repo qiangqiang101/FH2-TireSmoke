@@ -1,0 +1,154 @@
+# TireSmoke in ru: how to change it is in docs/translating.md of the FH2 Mod Platform.
+# The game's font has no drawing for the letter yo (it shows a box), so write ye instead, as the game's own text does.
+msgid ""
+msgstr ""
+"Project-Id-Version: TireSmoke\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#. the garage upgrade's name, under Custom upgrade > Tires and Rims
+#: src/kit.h:563
+#, max-length:40
+msgctxt "garage.kit.name"
+msgid "Tire Smoke Kit"
+msgstr "Комплект дыма шин"
+
+#. the upgrade's description in the garage
+#: src/kit.h:565
+#, max-length:110
+msgctxt "garage.kit.description"
+msgid "Colored tire smoke. With the kit on, pick the color in Paint Car > Tire Smoke Color."
+msgstr "Цветной дым из-под шин. Установив комплект, выберите цвет: Покрасить машину > Цвет дыма шин."
+
+#. the first choice, normal smoke (use the game's own word for a stock part)
+#: src/kit.h:567
+#, max-length:40
+msgctxt "garage.stock.name"
+msgid "Stock"
+msgstr "Серийный"
+
+#. the part you buy
+#: src/kit.h:569
+#, max-length:40
+msgctxt "garage.colored.name"
+msgid "Colored Tire Smoke"
+msgstr "Цветной дым шин"
+
+#. the description of the Stock choice
+#: src/kit.h:571
+#, max-length:110
+msgctxt "garage.stock.description"
+msgid "Normal tire smoke."
+msgstr "Обычный дым из-под шин."
+
+#. the description of the part you buy
+#: src/kit.h:573
+#, max-length:110
+msgctxt "garage.colored.description"
+msgid "Colors this car's tire smoke. Pick the color in Paint Car > Tire Smoke Color."
+msgstr "Окрашивает дым из-под шин этой машины. Выберите цвет: Покрасить машину > Цвет дыма шин."
+
+#. the box after choosing Tire Smoke Color, in capitals
+#: src/kit.h:575
+#, max-length:28
+msgctxt "paint.wheels.title"
+msgid "TIRE SMOKE COLOR"
+msgstr "ЦВЕТ ДЫМА ШИН"
+
+#. the question in that box
+#: src/kit.h:577
+#, max-length:60
+msgctxt "paint.wheels.message"
+msgid "Which wheels do you want to change?"
+msgstr "Какие колеса вы хотите изменить?"
+
+#. a choice in that box
+#: src/kit.h:579
+#, max-length:22
+msgctxt "paint.wheels.all"
+msgid "All Wheels"
+msgstr "Все колеса"
+
+#. a choice in that box
+#: src/kit.h:581
+#, max-length:22
+msgctxt "paint.wheels.front"
+msgid "Front Wheels"
+msgstr "Передние колеса"
+
+#. a choice in that box
+#: src/kit.h:583
+#, max-length:22
+msgctxt "paint.wheels.front_left"
+msgid "Front Left"
+msgstr "Переднее левое"
+
+#. a choice in that box
+#: src/kit.h:585
+#, max-length:22
+msgctxt "paint.wheels.front_right"
+msgid "Front Right"
+msgstr "Переднее правое"
+
+#. a choice in that box
+#: src/kit.h:587
+#, max-length:22
+msgctxt "paint.wheels.rear"
+msgid "Rear Wheels"
+msgstr "Задние колеса"
+
+#. a choice in that box
+#: src/kit.h:589
+#, max-length:22
+msgctxt "paint.wheels.rear_left"
+msgid "Rear Left"
+msgstr "Заднее левое"
+
+#. a choice in that box
+#: src/kit.h:591
+#, max-length:22
+msgctxt "paint.wheels.rear_right"
+msgid "Rear Right"
+msgstr "Заднее правое"
+
+#. the Paint Car tile for the tire smoke's color, in capitals like the game's own (PAINT RIMS)
+#: src/paint.h:118
+#, max-length:40
+msgctxt "paint.tile"
+msgid "TIRE SMOKE COLOR"
+msgstr "ЦВЕТ ДЫМА ШИН"
+
+#. the switch for all coloured smoke
+#: src/tiresmoke.cpp:282
+#, max-length:30
+msgctxt "row.Enabled.label"
+msgid "Colored Tire Smoke"
+msgstr "Цветной дым шин"
+
+#: src/tiresmoke.cpp:283
+#, max-length:450
+msgctxt "row.Enabled.description"
+msgid "Cars with the Tire Smoke Kit (Garage > Upgrades > Tires and Rims) have colored tire smoke. Pick the color in Paint Car > Tire Smoke Color, for all wheels or each one."
+msgstr "У машин с комплектом дыма шин (Гараж > Модификации > Шины и диски) дым из-под шин цветной. Цвет выбирается в меню Покрасить машину > Цвет дыма шин: для всех колес или для каждого отдельно."
+
+#. the chance of coloured smoke for each Drivatar, 0 to 100 %
+#: src/tiresmoke.cpp:291
+#, max-length:26
+msgctxt "row.DrivatarChance.label"
+msgid "Drivatars with Colored Smoke"
+msgstr "Аватары с цветным дымом"
+
+#: src/tiresmoke.cpp:292
+#, max-length:450
+msgctxt "row.DrivatarChance.description"
+msgid "How many Drivatars, in percent, have tire smoke of a random color. 0: none. Counts for Drivatars you meet from now on."
+msgstr "Сколько процентов аватаров гонщиков оставляют дым случайного цвета. 0: никто. Действует для аватаров, которых вы встретите с этого момента."
+
+#: src/tiresmoke.cpp:349
+#, max-length:450
+msgctxt "mod.description"
+msgid "Colored tire smoke: fit the Tire Smoke Kit in the garage and pick the color in Paint Car. Some Drivatars have it too."
+msgstr "Цветной дым из-под шин: установите в гараже комплект дыма шин и выберите цвет в меню Покрасить машину. Он есть и у некоторых аватаров гонщиков."

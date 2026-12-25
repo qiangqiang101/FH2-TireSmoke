@@ -1,0 +1,154 @@
+# TireSmoke in hu: how to change it is in docs/translating.md of the FH2 Mod Platform.
+# The game's font has no drawings for o and u with a double acute (they show as boxes), so write ö and ü instead.
+msgid ""
+msgstr ""
+"Project-Id-Version: TireSmoke\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. the garage upgrade's name, under Custom upgrade > Tires and Rims
+#: src/kit.h:563
+#, max-length:40
+msgctxt "garage.kit.name"
+msgid "Tire Smoke Kit"
+msgstr "Gumifüst-készlet"
+
+#. the upgrade's description in the garage
+#: src/kit.h:565
+#, max-length:110
+msgctxt "garage.kit.description"
+msgid "Colored tire smoke. With the kit on, pick the color in Paint Car > Tire Smoke Color."
+msgstr "Színes gumifüst. Ha a készlet fel van szerelve, a színt itt választhatod ki: Paint Car > Gumifüst színe."
+
+#. the first choice, normal smoke (use the game's own word for a stock part)
+#: src/kit.h:567
+#, max-length:40
+msgctxt "garage.stock.name"
+msgid "Stock"
+msgstr "Gyári"
+
+#. the part you buy
+#: src/kit.h:569
+#, max-length:40
+msgctxt "garage.colored.name"
+msgid "Colored Tire Smoke"
+msgstr "Színes gumifüst"
+
+#. the description of the Stock choice
+#: src/kit.h:571
+#, max-length:110
+msgctxt "garage.stock.description"
+msgid "Normal tire smoke."
+msgstr "Normál gumifüst."
+
+#. the description of the part you buy
+#: src/kit.h:573
+#, max-length:110
+msgctxt "garage.colored.description"
+msgid "Colors this car's tire smoke. Pick the color in Paint Car > Tire Smoke Color."
+msgstr "Kiszínezi az autó gumifüstjét. A színt itt választhatod ki: Paint Car > Gumifüst színe."
+
+#. the box after choosing Tire Smoke Color, in capitals
+#: src/kit.h:575
+#, max-length:28
+msgctxt "paint.wheels.title"
+msgid "TIRE SMOKE COLOR"
+msgstr "GUMIFÜST SZÍNE"
+
+#. the question in that box
+#: src/kit.h:577
+#, max-length:60
+msgctxt "paint.wheels.message"
+msgid "Which wheels do you want to change?"
+msgstr "Melyik kerekeket szeretnéd módosítani?"
+
+#. a choice in that box
+#: src/kit.h:579
+#, max-length:22
+msgctxt "paint.wheels.all"
+msgid "All Wheels"
+msgstr "Összes kerék"
+
+#. a choice in that box
+#: src/kit.h:581
+#, max-length:22
+msgctxt "paint.wheels.front"
+msgid "Front Wheels"
+msgstr "Elsö kerekek"
+
+#. a choice in that box
+#: src/kit.h:583
+#, max-length:22
+msgctxt "paint.wheels.front_left"
+msgid "Front Left"
+msgstr "Bal elsö"
+
+#. a choice in that box
+#: src/kit.h:585
+#, max-length:22
+msgctxt "paint.wheels.front_right"
+msgid "Front Right"
+msgstr "Jobb elsö"
+
+#. a choice in that box
+#: src/kit.h:587
+#, max-length:22
+msgctxt "paint.wheels.rear"
+msgid "Rear Wheels"
+msgstr "Hátsó kerekek"
+
+#. a choice in that box
+#: src/kit.h:589
+#, max-length:22
+msgctxt "paint.wheels.rear_left"
+msgid "Rear Left"
+msgstr "Bal hátsó"
+
+#. a choice in that box
+#: src/kit.h:591
+#, max-length:22
+msgctxt "paint.wheels.rear_right"
+msgid "Rear Right"
+msgstr "Jobb hátsó"
+
+#. the Paint Car tile for the tire smoke's color, in capitals like the game's own (PAINT RIMS)
+#: src/paint.h:118
+#, max-length:40
+msgctxt "paint.tile"
+msgid "TIRE SMOKE COLOR"
+msgstr "GUMIFÜST SZÍNE"
+
+#. the switch for all coloured smoke
+#: src/tiresmoke.cpp:282
+#, max-length:30
+msgctxt "row.Enabled.label"
+msgid "Colored Tire Smoke"
+msgstr "Színes gumifüst"
+
+#: src/tiresmoke.cpp:283
+#, max-length:450
+msgctxt "row.Enabled.description"
+msgid "Cars with the Tire Smoke Kit (Garage > Upgrades > Tires and Rims) have colored tire smoke. Pick the color in Paint Car > Tire Smoke Color, for all wheels or each one."
+msgstr "A gumifüst-készlettel felszerelt autóknak (Garage > Upgrades > Tires and Rims) színes a gumifüstje. A színt itt választhatod ki: Paint Car > Gumifüst színe, az összes kerékhez vagy kerekenként."
+
+#. the chance of coloured smoke for each Drivatar, 0 to 100 %
+#: src/tiresmoke.cpp:291
+#, max-length:26
+msgctxt "row.DrivatarChance.label"
+msgid "Drivatars with Colored Smoke"
+msgstr "Színes füstü Drivatarok"
+
+#: src/tiresmoke.cpp:292
+#, max-length:450
+msgctxt "row.DrivatarChance.description"
+msgid "How many Drivatars, in percent, have tire smoke of a random color. 0: none. Counts for Drivatars you meet from now on."
+msgstr "A Drivatarok hány százalékának legyen véletlenszerü színü gumifüstje. 0: egyiknek sem. A mostantól felbukkanó Drivatarokra érvényes."
+
+#: src/tiresmoke.cpp:349
+#, max-length:450
+msgctxt "mod.description"
+msgid "Colored tire smoke: fit the Tire Smoke Kit in the garage and pick the color in Paint Car. Some Drivatars have it too."
+msgstr "Színes gumifüst: szereld fel a gumifüst-készletet a garázsban, és válaszd ki a színt itt: Paint Car. Néhány Drivatarnak is van."
